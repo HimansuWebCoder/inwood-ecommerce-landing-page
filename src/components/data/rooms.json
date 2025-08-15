@@ -1,0 +1,32 @@
+[
+	{
+		"name":  "Armchair",
+		"image": "./images/rooms.jpg",
+		"bg": "url('/images/interior.jpg')",
+		"isShowButton": true
+	},
+	{
+		"name":  "Premium Sofa",
+		"image": "./images/rooms.jpg",
+		"bg": "url('/images/bedroom.jpg')",
+		"isShowButton": false
+	},
+	{
+		"name":  "Minimal Sofa",
+		"image": "./images/rooms.jpg",
+		"bg": "url('/images/workplace.jpg')",
+		"isShowButton": false
+	},
+	{
+		"name":  "Dining Chair",
+		"image": "./images/rooms.jpg",
+		"bg": "url('/images/kitchen.jpg')",
+		"isShowButton": false
+	},
+	{
+		"name":  "Armchair",
+		"image": "./images/rooms.jpg",
+		"bg": "url('/images/interior.jpg')",
+		"isShowButton": true
+	}
+]

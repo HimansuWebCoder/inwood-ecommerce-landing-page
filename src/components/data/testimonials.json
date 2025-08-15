@@ -1,0 +1,20 @@
+[
+  {
+    "feedback": "My experience with Mark is a complete success, from customer service, wide range of products, clean store, purchasing experience, the newsletter. Thank you.",
+    "reviewer": "Leona Paul",
+    "profession": "CEO of Floatcom",
+    "img": "./images/bg.jpg"
+  },
+  {
+    "feedback": "Absolutely loved the experience. Fast delivery and amazing support team. Will definitely come back!",
+    "reviewer": "James Warden",
+    "profession": "Co-founder of Techbrew",
+    "img": "./images/bedroom.jpg"
+  },
+  {
+    "feedback": "Shopping has never been this easy. Clean UI, great quality, and responsive customer care!",
+    "reviewer": "Isha Patel",
+    "profession": "CMO at Weblify",
+    "img": "./images/workplace.jpg"
+  }
+]

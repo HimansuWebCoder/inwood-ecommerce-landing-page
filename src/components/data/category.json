@@ -1,0 +1,62 @@
+[
+    {
+        "bedroom": [
+            { "image": "./images/bedroom.jpg" },
+            { "image": "./images/bedroom.jpg" },
+            { "image": "./images/bedroom.jpg" },
+            { "image": "./images/bedroom.jpg" },
+            { "image": "./images/bedroom.jpg" },
+            { "image": "./images/bedroom.jpg" }
+        ]
+    },
+    {
+        "dinning-room": [
+            { "image": "./images/dinning-room.jpg" },
+            { "image": "./images/dinning-room.jpg" },
+            { "image": "./images/dinning-room.jpg" },
+            { "image": "./images/dinning-room.jpg" },
+            { "image": "./images/dinning-room.jpg" },
+            { "image": "./images/dinning-room.jpg" }
+        ]
+    },
+    {
+        "meeting-room": [
+            { "image": "./images/meeting-room.jpg" },
+            { "image": "./images/meeting-room.jpg" },
+            { "image": "./images/meeting-room.jpg" },
+            { "image": "./images/meeting-room.jpg" },
+            { "image": "./images/meeting-room.jpg" },
+            { "image": "./images/meeting-room.jpg" }
+        ]
+    },
+    {
+        "workspace": [
+            { "image": "./images/workplace.jpg" },
+            { "image": "./images/workplace.jpg" },
+            { "image": "./images/workplace.jpg" },
+            { "image": "./images/workplace.jpg" },
+            { "image": "./images/workplace.jpg" },
+            { "image": "./images/workplace.jpg" }
+        ]
+    },
+    {
+        "living-room": [
+            { "image": "./images/living-place.jpg" },
+            { "image": "./images/living-place.jpg" },
+            { "image": "./images/living-place.jpg" },
+            { "image": "./images/living-place.jpg" },
+            { "image": "./images/living-place.jpg" },
+            { "image": "./images/living-place.jpg" }
+        ]
+    },
+    {
+        "kitchen": [
+            { "image": "./images/kitchen.jpg" },
+            { "image": "./images/kitchen.jpg" },
+            { "image": "./images/kitchen.jpg" },
+            { "image": "./images/kitchen.jpg" },
+            { "image": "./images/kitchen.jpg" },
+            { "image": "./images/kitchen.jpg" }
+        ]
+    }
+]

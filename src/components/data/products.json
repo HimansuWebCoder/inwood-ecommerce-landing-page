@@ -1,0 +1,30 @@
+[
+	{
+		"name":  "Armchair",
+		"image": "./images/chair1.png",
+		"description": "Light single chair",
+		"bgcolor": "#CAF3E5",
+		"price": 145
+	},
+	{
+		"name":  "Premium Sofa",
+		"image": "./images/chair2.png",
+		"description": "Light single chair",
+		"bgcolor": "#E0EFF6",
+		"price": 145
+	},
+	{
+		"name":  "Minimal Sofa",
+		"image": "./images/chair3.png",
+		"description": "Light single chair",
+		"bgcolor": "#EEEBFF",
+		"price": 145
+	},
+	{
+		"name":  "Dining Chair",
+		"image": "./images/chair4.png",
+		"description": "Light single chair",
+		"bgcolor": "#FFF4E7",
+		"price": 145
+	}
+]
